@@ -20,17 +20,17 @@
 package org.sonar.plugins.l10n;
 
 import org.sonar.api.Plugin;
-
 import java.util.Collections;
 
 public final class ChinesePackPlugin implements Plugin {
 
-  @Override
-  public String toString() {
-    return getClass().getSimpleName();
-  }
-  @Override
-  public void define(Context context) {
-    context.addExtensions(Collections.emptyList());
-  }
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    @Override
+    public void define(Context context) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

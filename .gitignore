@@ -27,3 +27,8 @@ Thumbs.db
 # Folder config file
 Desktop.ini
 /build
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
